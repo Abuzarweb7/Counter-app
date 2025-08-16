@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h2{
+    text-align: center;
+    font-size: 2rem;
+    position: relative;
+    top: 100px;
+}
+#result{
+       text-align: center;
+    font-size: 2rem;
+    position: relative;
+    top: 150px;
+}
+
+button{
+    position: relative;
+    top: 200px;
+    left: 800px;
+}
+#btnIncreament{
+    padding: 10px 30px;
+    background-color: #008000;
+    color: #ffff;
+    border: none;
+    border-radius: 10px;
+}
+#btnDereament{
+     padding: 10px 30px;
+         color: #ffff;
+         background-color: #ff0000;
+      border: none;
+    border-radius: 10px;
+}
+#btnReset{
+    padding: 10px 20px;
+    background-color: #00ffff;
+     color: #ffff;
+      border: none;
+    border-radius: 10px;
+}
